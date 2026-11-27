@@ -43,6 +43,8 @@ AcxiomCRM/
 │   └── UsersController.cs
 ├── Data/
 │   └── CrmDb.cs
+├── Database/
+│   └── AcxiomCRM.sql
 ├── Models/
 │   ├── Activity.cs
 │   ├── Customer.cs

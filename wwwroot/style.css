@@ -1,0 +1,351 @@
+:root {
+    font-family: Inter, Arial, sans-serif;
+    color: #162e30;
+    background: #f5f7f4
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #f5f7f4;
+    color: #162e30;
+    font: 15px/1.5 Inter, Arial, sans-serif
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit
+}
+
+button,
+a {
+    cursor: pointer
+}
+
+button {
+    border: 1px solid #b6c6bf;
+    background: white;
+    color: #16493f;
+    border-radius: 7px;
+    padding: .5rem .9rem;
+    font-weight: 600
+}
+
+button:disabled {
+    opacity: .45;
+    cursor: default
+}
+
+.primary {
+    background: #0891b2;
+    border-color: #0891b2;
+    color: white;
+}
+
+.brand {
+    font-weight: 800;
+    font-size: 1.35rem;
+    letter-spacing: -.06em
+}
+
+.mark {
+    display: inline-grid;
+    place-items: center;
+    background: #bde79d;
+    color: #173c31;
+    border-radius: 9px;
+    width: 35px;
+    height: 35px;
+    margin-right: 9px;
+    font-size: 20px
+}
+
+aside {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 218px;
+    background: #143b35;
+    color: white;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px
+}
+
+nav {
+    display: grid;
+    gap: 4px
+}
+
+nav a {
+    color: #dbe8de;
+    text-decoration: none;
+    padding: 8px 13px;
+    border-radius: 7px
+}
+
+nav a.active,
+nav a:hover {
+    color: white;
+    background: #315b50
+}
+
+.account {
+    margin-top: auto;
+    overflow-wrap: anywhere;
+    font-size: 13px
+}
+
+.account button {
+    margin-top: 10px
+}
+
+main {
+    margin-left: 218px;
+    padding: clamp(20px, 4vw, 65px);
+    max-width: 1600px
+}
+
+h1 {
+    font-family: Georgia, serif;
+    letter-spacing: -.045em;
+    font-size: clamp(33px, 4vw, 55px);
+    font-weight: 500;
+    margin: 0 0 20px
+}
+
+h2 {
+    font-size: 1.12rem;
+    margin: 0 0 12px
+}
+
+.top,
+.tools,
+.actions,
+.pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px
+}
+
+.tools,
+.pager {
+    justify-content: flex-start;
+    margin: 15px 0
+}
+
+.cards,
+.charts,
+.fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 14px
+}
+
+.tile,
+.panel,
+dialog,
+.login {
+    background: white;
+    border: 1px solid #d9e1db;
+    border-radius: 13px;
+    padding: 20px
+}
+
+.tile strong {
+    display: block;
+    font: 34px Georgia, serif;
+    margin-top: 10px
+}
+
+.tile:first-child {
+    background: #e1eed9
+}
+
+.charts {
+    margin: 18px 0;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr))
+}
+
+.panel {
+    overflow: auto
+}
+
+.plot {
+    height: 195px
+}
+
+.login {
+    max-width: 420px;
+    margin: 12vh auto;
+    padding: 32px
+}
+
+.login h1 {
+    margin-top: 28px
+}
+
+.login form,
+label {
+    display: grid;
+    gap: 6px
+}
+
+.login form,
+.fields {
+    gap: 16px
+}
+
+.login button {
+    margin-top: 8px
+}
+
+input,
+select,
+textarea {
+    padding: .55rem;
+    border-radius: 6px;
+    border: 1px solid #b7c8bf;
+    background: white;
+    max-width: 100%;
+    min-width: 0
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%
+}
+
+th,
+td {
+    padding: 12px 9px;
+    border-bottom: 1px solid #e4eae4;
+    text-align: left;
+    vertical-align: middle
+}
+
+th {
+    font-size: 12px;
+    color: #547168
+}
+
+td button {
+    font-size: 13px;
+    margin: 2px
+}
+
+.pager {
+    justify-content: flex-end
+}
+
+dialog {
+    width: min(690px, 95vw);
+    max-height: 90vh;
+    color: inherit
+}
+
+dialog::backdrop {
+    background: #142c2780
+}
+
+dialog .actions {
+    margin-top: 18px
+}
+
+#notice:not(:empty) {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    max-width: 85vw;
+    background: #173e34;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    z-index: 5
+}
+
+.error {
+    color: #942f23;
+    white-space: pre-line
+}
+
+.muted {
+    color: #536d62
+}
+
+@media(max-width:760px) {
+    aside {
+        position: static;
+        width: auto;
+        gap: 10px;
+        padding: 16px
+    }
+
+    nav {
+        display: flex;
+        overflow: auto
+    }
+
+    nav a {
+        white-space: nowrap
+    }
+
+    .account {
+        display: flex;
+        align-items: center;
+        gap: 12px
+    }
+
+    .account button {
+        margin: 0
+    }
+
+    main {
+        margin: 0;
+        padding: 20px
+    }
+
+    .login {
+        margin: 7vh 14px
+    }
+
+    .panel {
+        padding: 12px
+    }
+}
+/* Distinct role entry pages and shared responsive portal selector. */
+.portal-home { max-width: 1050px; margin: 10vh auto; padding: 30px; }
+.eyebrow { margin: 24px 0 8px; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 700; color: #536d62; }
+.portal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 16px; margin-top: 28px; }
+.portal-card { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; background: white; border: 1px solid #d9e1db; border-radius: 14px; padding: 24px; text-decoration: none; color: #162e30; transition: border-color .15s, transform .15s; }
+.portal-card:hover, .portal-card:focus-visible { border-color: #195c4d; transform: translateY(-2px); color: #162e30; }
+.portal-card h2, .portal-card p { margin: 0; }
+.portal-card p { flex: 1; color: #536d62; }
+.portal-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; font-size: 20px; font-weight: 800; background: #d8e9f7; color: #24486c; }
+.portal-icon.SalesExecutive { background: #e1eed9; color: #195c4d; }
+.portal-icon.Manager { background: #eee5f8; color: #624182; }
+.portal-link, .back-link { color: #195c4d; font-weight: 600; }
+.back-link { display: block; margin-top: 20px; font-size: 14px; }
+.role-login { border-top: 5px solid #195c4d; margin-top: 7vh; }
+.role-login.Admin { border-top-color: #24486c; }
+.role-login.Admin .primary { background: #24486c; border-color: #24486c; }
+.role-login.Manager { border-top-color: #624182; }
+.role-login.Manager .primary { background: #624182; border-color: #624182; }
+.role-login h1 { font-size: clamp(30px, 4vw, 40px); margin: 0 0 12px; }
+.role-login .error:empty { display: none; }
+.full-button { width: 100%; }
+.password-wrap { display: flex; gap: 6px; }
+.password-wrap input { flex: 1; width: 100%; }
+.password-wrap button { margin: 0; font-size: 13px; }
+.access-help, .session-info { background: #f5f7f4; padding: 12px; border-radius: 8px; color: #536d62; font-size: 13px; margin-top: 18px; }
+.workspace-label { margin-top: -16px; color: #bde79d; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; }
+.all-portals { color: #dbe8de; }
+aside { overflow-y: auto; }
+@media(max-width:760px) { .portal-home { margin: 4vh auto; padding: 20px; } .role-login { margin: 4vh 14px; } .workspace-label { margin-top: 0; } }
